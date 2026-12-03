@@ -1,4 +1,4 @@
-**English** | [Українська](README.uk.md)
+**English** | [Українська](README.uk.md) | [Русский](README.ru.md)
 
 # AIAssistantAPI
 
@@ -75,3 +75,7 @@ npm run dev    # ts-node src/main.ts
 npm run build  # compile TypeScript to dist/
 npm start      # run compiled dist/main.js
 ```
+
+## License
+
+[MIT](LICENSE)
