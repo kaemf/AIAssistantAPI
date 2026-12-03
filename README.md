@@ -1,3 +1,5 @@
+**English** | [Українська](README.uk.md)
+
 # AIAssistantAPI
 
 Backend service for a real-estate platform combining two pipelines in a single TypeScript / Express application:
@@ -73,7 +75,3 @@ npm run dev    # ts-node src/main.ts
 npm run build  # compile TypeScript to dist/
 npm start      # run compiled dist/main.js
 ```
-
-## License
-
-MIT
