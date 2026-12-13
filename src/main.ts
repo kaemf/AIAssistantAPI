@@ -1,5 +1,5 @@
-// AI Assistant
-// Developed by Yaroslav Volkivskyi (TheLaidSon)
+// AI Assistant API
+// Developed by Yaroslav Volkivskyi
 
 // Actual v0.9
 
@@ -36,7 +36,7 @@ async function main() {
           _dom_offset = dom_offset.toString();
 
         if (executeOLX) {
-          console.log(`${dom_offset}th - Start OLX Parsing...`);
+          console.log(`${offset}th - Start OLX Parsing...`);
           executeOLX = await olx.getRealEstateAds(_offset, 50);
           console.log('OLX Parsing Finished.');
           await redis.set('olx_offset')(String(_offset + 50));
