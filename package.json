@@ -7,6 +7,7 @@
     "dev": "ts-node src/main.ts",
     "build": "tsc",
     "start": "node dist/main.js",
+    "test": "npm run build && node --test tests/*.test.js",
     "prod": "npm run build && npm start"
   },
   "devDependencies": {
@@ -16,7 +17,8 @@
     "@types/node": "^18.15.3",
     "@types/node-schedule": "^2.1.7",
     "@types/puppeteer": "^5.4.7",
-    "@types/turf": "^3.5.32"
+    "@types/turf": "^3.5.32",
+    "typescript": "^5.9.2"
   },
   "dependencies": {
     "@turf/turf": "^7.2.0",
